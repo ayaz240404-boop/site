@@ -1,0 +1,96 @@
+{
+  "title": "Theory of limits",
+  "time_minutes": 20,
+  "questions": [
+    {
+      "question": "What is a constant quantity?",
+      "options": [
+        { "answer": "A value that takes at least two numerical values during the investigation of some process.", "correct": false },
+        { "answer": "A value that does not change its numerical value during the investigation of some process.", "correct": true },
+        { "answer": "A variable quantity that approaches a limit equal to zero.", "correct": false },
+        { "answer": "A set of objects united by a characteristic property.", "correct": false }
+      ]
+    },
+    {
+      "question": "What is a variable quantity?",
+      "options": [
+        { "answer": "A collection of elements with a common property.", "correct": false },
+        { "answer": "A value that takes at least two numerical values during the investigation of some process.", "correct": true },
+        { "answer": "A value that remains constant during a process.", "correct": false },
+        { "answer": "A value that does not increase.", "correct": false }
+      ]
+    },
+    {
+      "question": "What is an infinitesimal quantity?",
+      "options": [
+        { "answer": "A variable quantity that becomes greater than any preassigned number.", "correct": false },
+        { "answer": "The absolute value of a real number.", "correct": false },
+        { "answer": "A variable quantity that approaches a limit equal to zero.", "correct": true },
+        { "answer": "A sequence that continues indefinitely.", "correct": false }
+      ]
+    },
+    {
+      "question": "What is an infinitely large quantity?",
+      "options": [
+        { "answer": "A variable quantity that becomes and remains greater in absolute value than any preassigned number.", "correct": true },
+        { "answer": "A quantity that does not decrease.", "correct": false },
+        { "answer": "A set of numbers between two given numbers.", "correct": false },
+        { "answer": "A sequence that ends.", "correct": false }
+      ]
+    },
+    {
+      "question": "What does monotonically increasing mean?",
+      "options": [
+        { "answer": "A quantity that approaches zero.", "correct": false },
+        { "answer": "A quantity that does not decrease.", "correct": true },
+        { "answer": "A set of objects with a shared property.", "correct": false },
+        { "answer": "A value that remains constant.", "correct": false }
+      ]
+    },
+    {
+      "question": "What is a neighborhood of a point?",
+      "options": [
+        { "answer": "The set of all points at a small distance from the given point.", "correct": true },
+        { "answer": "The absolute value of a real number.", "correct": false },
+        { "answer": "A value that takes multiple values during a process.", "correct": false },
+        { "answer": "An ordered list of numbers.", "correct": false }
+      ]
+    },
+    {
+      "question": "What is a number sequence?",
+      "options": [
+        { "answer": "An ordered list of numbers governed by a pattern or rule.", "correct": true },
+        { "answer": "A variable quantity that remains constant.", "correct": false },
+        { "answer": "A set of points near a given point.", "correct": false },
+        { "answer": "A numerical interval.", "correct": false }
+      ]
+    },
+    {
+      "question": "What is a numerical interval?",
+      "options": [
+        { "answer": "The set of all numbers between two given numbers.", "correct": true },
+        { "answer": "A value that approaches zero.", "correct": false },
+        { "answer": "A sequence that ends.", "correct": false },
+        { "answer": "A variable quantity that changes.", "correct": false }
+      ]
+    },
+    {
+      "question": "What is a set?",
+      "options": [
+        { "answer": "A quantity that does not increase.", "correct": false },
+        { "answer": "An ordered list of numbers.", "correct": false },
+        { "answer": "A collection of objects united by a common characteristic property.", "correct": true },
+        { "answer": "The absolute value of a number.", "correct": false }
+      ]
+    },
+    {
+      "question": "What is the absolute value of a real number?",
+      "options": [
+        { "answer": "The value of the number with its sign.", "correct": false },
+        { "answer": "The limit of a function at a point.", "correct": false },
+        { "answer": "The distance between two points.", "correct": false },
+        { "answer": "The non-negative value of the number without considering the sign.", "correct": true }
+      ]
+    }
+  ]
+}

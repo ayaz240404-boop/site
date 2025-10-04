@@ -1,0 +1,10 @@
+{
+    "name": "yandexcloud/site",
+    "description": "Yandex Cloud Translate integration for site",
+    "require": {
+        "tsyvkunov/yandex-cloud-translate": "^1.0",
+        "firebase/php-jwt": "^6.11"
+    },
+    "minimum-stability": "beta",
+    "prefer-stable": true
+}

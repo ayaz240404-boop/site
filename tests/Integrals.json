@@ -1,0 +1,95 @@
+{
+  "topic": "Integrals",
+  "questions": [
+    {
+      "question": "What does a definite integral calculate?",
+      "options": [
+        {"answer": "The derivative of a function", "correct": false},
+        {"answer": "The area under the graph of a function between specified limits", "correct": true},
+        {"answer": "A family of all antiderivatives", "correct": false},
+        {"answer": "The sum of function values over an infinite interval", "correct": false}
+      ]
+    },
+    {
+      "question": "What is an antiderivative?",
+      "options": [
+        {"answer": "A function whose derivative equals zero", "correct": false},
+        {"answer": "A function F(x) whose derivative equals a given function f(x)", "correct": true},
+        {"answer": "A function defined only on infinite intervals", "correct": false},
+        {"answer": "A sum approximating a definite integral", "correct": false}
+      ]
+    },
+    {
+      "question": "What characterizes an improper integral of the first kind?",
+      "options": [
+        {"answer": "The function has discontinuities inside the interval", "correct": false},
+        {"answer": "One or both integration limits are infinite", "correct": true},
+        {"answer": "It has no limits of integration", "correct": false},
+        {"answer": "It equals a family of antiderivatives", "correct": false}
+      ]
+    },
+    {
+      "question": "Which statement is true about improper integrals of the second kind?",
+      "options": [
+        {"answer": "The function has infinite limits of integration", "correct": false},
+        {"answer": "The function has discontinuities or unbounded values inside the interval", "correct": true},
+        {"answer": "They represent the family of all antiderivatives", "correct": false},
+        {"answer": "They approximate the definite integral using sums", "correct": false}
+      ]
+    },
+    {
+      "question": "What does an indefinite integral represent?",
+      "options": [
+        {"answer": "A definite integral with specified limits", "correct": false},
+        {"answer": "A family of all antiderivatives of a function", "correct": true},
+        {"answer": "An integral with infinite limits", "correct": false},
+        {"answer": "The sum of function values over a finite number of intervals", "correct": false}
+      ]
+    },
+    {
+      "question": "What is the integral sum of a function?",
+      "options": [
+        {"answer": "The exact value of a definite integral", "correct": false},
+        {"answer": "A sum of function values over intervals approximating the definite integral", "correct": true},
+        {"answer": "An antiderivative function", "correct": false},
+        {"answer": "A function with discontinuities", "correct": false}
+      ]
+    },
+    {
+      "question": "What do the lower and upper limits of integration define?",
+      "options": [
+        {"answer": "The interval over which the definite integral is computed", "correct": true},
+        {"answer": "The family of antiderivatives", "correct": false},
+        {"answer": "The discontinuity points of the function", "correct": false},
+        {"answer": "The derivative of the function", "correct": false}
+      ]
+    },
+    {
+      "question": "What is integration of a function?",
+      "options": [
+        {"answer": "Finding the derivative of a function", "correct": false},
+        {"answer": "Finding the antiderivative or calculating the definite integral", "correct": true},
+        {"answer": "Evaluating sums over infinite intervals", "correct": false},
+        {"answer": "Finding discontinuities of a function", "correct": false}
+      ]
+    },
+    {
+      "question": "What is an integral curve?",
+      "options": [
+        {"answer": "A graph of the derivative of a function", "correct": false},
+        {"answer": "A graph of the antiderivative or definite integral over an interval", "correct": true},
+        {"answer": "A numerical approximation of an integral", "correct": false},
+        {"answer": "A function with infinite limits", "correct": false}
+      ]
+    },
+    {
+      "question": "When does an improper integral converge?",
+      "options": [
+        {"answer": "When the limit of the variable replacing infinity or discontinuity points exists and is finite", "correct": true},
+        {"answer": "When the integral has no limits", "correct": false},
+        {"answer": "When the function is continuous everywhere", "correct": false},
+        {"answer": "When the sum of function values is infinite", "correct": false}
+      ]
+    }
+  ]
+}
